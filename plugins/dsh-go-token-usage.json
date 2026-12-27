@@ -1,6 +1,6 @@
 {
   "name": "dsh-go-token-usage",
-  "version": "0.4.3",
+  "version": "0.4.4",
   "title": {
     "zh": "Token 用量",
     "en": "Token usage"
@@ -20,8 +20,10 @@
     "DeepSeek 峰谷价"
   ],
   "screenshots": [
-    "https://raw.githubusercontent.com/boyexquisite/dsh-go-token-usage/main/docs/panel.jpg",
-    "https://raw.githubusercontent.com/boyexquisite/dsh-go-token-usage/main/docs/preview.png"
+    "https://raw.githubusercontent.com/boyexquisite/dsh-go-token-usage/main/docs/controls.png",
+    "https://raw.githubusercontent.com/boyexquisite/dsh-go-token-usage/main/docs/preview.png",
+    "https://raw.githubusercontent.com/boyexquisite/dsh-go-token-usage/main/docs/controls.en.png",
+    "https://raw.githubusercontent.com/boyexquisite/dsh-go-token-usage/main/docs/preview.en.png"
   ],
   "homepage": "https://github.com/boyexquisite/dsh-go-token-usage"
 }
