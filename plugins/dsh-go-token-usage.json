@@ -1,6 +1,6 @@
 {
   "name": "dsh-go-token-usage",
-  "version": "0.4.3",
+  "version": "0.4.4",
   "title": {
     "zh": "Token 用量",
     "en": "Token usage"
@@ -9,19 +9,12 @@
     "zh": "统计 DSH、Codex、反重力和 Claude Code 本机用量，查看已报缓存命中率、客户端占比和趋势，生成用量卡片",
     "en": "Local DSH, Codex, Antigravity and Claude Code usage, reported cache hit rates, client shares, trends and shareable cards"
   },
-  "category": "usage",
-  "tags": [
-    "quota",
-    "android"
-  ],
-  "keywords": [
-    "Token 统计",
-    "缓存命中",
-    "DeepSeek 峰谷价"
-  ],
+  "category": "productivity",
   "screenshots": [
-    "https://raw.githubusercontent.com/boyexquisite/dsh-go-token-usage/main/docs/panel.jpg",
-    "https://raw.githubusercontent.com/boyexquisite/dsh-go-token-usage/main/docs/preview.png"
+    "https://raw.githubusercontent.com/boyexquisite/dsh-go-token-usage/main/docs/controls.png",
+    "https://raw.githubusercontent.com/boyexquisite/dsh-go-token-usage/main/docs/preview.png",
+    "https://raw.githubusercontent.com/boyexquisite/dsh-go-token-usage/main/docs/controls.en.png",
+    "https://raw.githubusercontent.com/boyexquisite/dsh-go-token-usage/main/docs/preview.en.png"
   ],
   "homepage": "https://github.com/boyexquisite/dsh-go-token-usage"
 }
